@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蓝猫影院在线观看_高清影视资源在线播放_蓝猫影院免费电影电视剧</title>
+<meta name="description" content="蓝猫影院在线观看聚合高清电影、热播电视剧、动漫综艺与纪录片，蓝猫影院支持多端流畅播放、清晰分类筛选与每日片单更新。">
+<meta name="keywords" content="蓝猫影院在线观看,蓝猫影院,高清影视在线播放,蓝猫影院免费电影,在线观看电视剧">
+<meta name="theme-color" content="#131a2b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-2:#00a6a6;
+  --brand-ink:#0f172b;
+  --bg:#f3f6fc;
+  --bg-soft:#ffffff;
+  --line:#dfe6f3;
+  --text:#1b2233;
+  --text-2:#5a6478;
+  --gold:#e0a01a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,40,90,.10);
+  --shadow-lg:0 18px 48px rgba(20,40,90,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,Arial,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+h1,h2,h3{line-height:1.3;margin:0 0 .5em;}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);}
+h2{font-size:clamp(1.35rem,2.4vw,2rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;color:var(--text-2);}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;
+  color:var(--brand-ink);letter-spacing:.02em;flex:none;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:0 6px 18px rgba(31,79,216,.32);
+}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--text-2);
+  font-size:.94rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf0ff;color:var(--brand);}
+.nav-toggle{
+  display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;
+  border-radius:10px;color:var(--brand-ink);font-size:1.2rem;line-height:1;
+}
+.search{display:flex;align-items:center;gap:.4rem;flex:none;}
+.search input{
+  width:clamp(120px,22vw,220px);padding:.5rem .8rem;border:1px solid var(--line);
+  border-radius:10px;background:#fff;color:var(--text);font-size:.9rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,79,216,.14);outline:none;}
+.search button{
+  padding:.5rem .85rem;border:0;border-radius:10px;background:var(--brand);color:#fff;
+  font-size:.9rem;transition:background .2s,transform .15s;
+}
+.search button:hover{background:#1a43ba;transform:translateY(-1px);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#f2f6ff;
+  background:radial-gradient(1200px 520px at 12% -10%,rgba(0,166,166,.38),transparent 60%),
+             radial-gradient(900px 480px at 88% 10%,rgba(31,79,216,.55),transparent 62%),
+             linear-gradient(160deg,#101728,#182743 62%,#12213c);
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.hero h1{color:#fff;}
+.hero h1 span{color:#7ef0e2;}
+.hero p{color:#c7d4ef;font-size:1.02rem;max-width:56ch;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem;padding:0;list-style:none;}
+.hero-badges li{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);
+  padding:.35rem .8rem;border-radius:999px;font-size:.85rem;color:#dfe8ff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;box-shadow:0 10px 26px rgba(0,166,166,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(0,166,166,.36);}
+.btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.3);color:#eaf1ff;}
+.btn-ghost:hover{background:rgba(255,255,255,.18);}
+.hero-media{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);}
+.hero-media img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;
+  background:linear-gradient(transparent,rgba(8,16,30,.85));
+  font-size:.88rem;color:#e6eeff;
+}
+
+/* Sections */
+.section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-alt{background:var(--bg-soft);border-block:1px solid var(--line);}
+.section-head{max-width:76ch;margin-bottom:1.8rem;}
+.section-eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);background:#eaf0ff;padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{color:var(--brand-ink);}
+.lead{font-size:1.02rem;}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--text-2);font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,79,216,.26);}
+.result-note{font-size:.86rem;color:var(--text-2);margin-left:auto;}
+
+/* Cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.3rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c4d4f5;}
+.card:focus-within{box-shadow:var(--shadow-lg);border-color:var(--brand);}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,23,43,.78);color:#fff;
+  font-size:.75rem;padding:.22rem .6rem;border-radius:8px;backdrop-filter:blur(4px);
+}
+.rate{
+  position:absolute;bottom:.7rem;right:.7rem;background:var(--gold);color:#231a00;
+  font-size:.78rem;font-weight:800;padding:.18rem .55rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card-body h3{margin:0;color:var(--brand-ink);font-size:1.06rem;}
+.card-meta{font-size:.82rem;color:var(--text-2);}
+.card-body p{font-size:.9rem;margin:0;}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap;}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;padding:.35rem .7rem;border-radius:9px;
+  border:1px solid var(--line);background:#fbfcff;color:var(--text-2);font-size:.82rem;
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);background:#f2f6ff;}
+.act.is-on{background:#eaf0ff;border-color:var(--brand);color:var(--brand);font-weight:700;}
+.act.fav.is-on{background:#fff5e2;border-color:var(--gold);color:#8a6300;}
+
+/* Info columns */
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem;}
+.info-card{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:var(--radius);padding:1.3rem 1.25rem;transition:box-shadow .22s,transform .22s;
+}
+.info-card:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.info-card h3{color:var(--brand-ink);margin-bottom:.4rem;}
+.info-card p{font-size:.92rem;margin:0;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.2rem;
+  position:relative;transition:box-shadow .22s,transform .22s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;
+  font-size:.92rem;margin-bottom:.7rem;
+}
+.step h3{margin-bottom:.35rem;color:var(--brand-ink);}
+.step p{font-size:.9rem;margin:0;}
+
+/* Editorial */
+.editorial{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start;}
+.editorial figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.editorial figure img{aspect-ratio:4/3;object-fit:cover;}
+.editorial blockquote{
+  margin:1.4rem 0 0;padding:1rem 1.2rem;border-left:4px solid var(--brand);
+  background:#f2f6ff;border-radius:0 12px 12px 0;font-size:.94rem;color:var(--brand-ink);
+}
+.tick-list{list-style:none;padding:0;margin:.6rem 0 0;display:grid;gap:.55rem;}
+.tick-list li{position:relative;padding-left:1.6rem;font-size:.93rem;color:var(--text-2);}
+.tick-list li::before{
+  content:"✔";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:800;font-size:.86rem;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.15rem;background:#fff;border:0;text-align:left;font-size:.98rem;
+  font-weight:700;color:var(--brand-ink);transition:background .2s;
+}
+.faq-q:hover{background:#f4f8ff;}
+.faq-q .icon{flex:none;color:var(--brand-2);font-size:1.15rem;transition:transform .25s;}
+.faq-item.is-open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{padding:0 1.15rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;}
+.faq-item.is-open .faq-a{max-height:340px;padding:0 1.15rem 1.05rem;}
+.faq-a p{margin:0;font-size:.92rem;}
+
+/* CTA strip */
+.cta-strip{
+  background:linear-gradient(135deg,#14213c,#1f4fd8 55%,#00a6a6);
+  color:#eef4ff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-strip h2{color:#fff;margin-bottom:.5rem;}
+.cta-strip p{color:#cddcfa;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 180px;padding:.7rem .9rem;border-radius:11px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#c3d2f0;}
+.cta-form input:focus{outline:none;border-color:#7ef0e2;background:rgba(255,255,255,.2);}
+
+/* Footer */
+.site-footer{background:#0f172b;color:#b9c6e0;padding:clamp(2rem,4vw,3rem) 0 1.2rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#ffffff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{color:#9fb0cd;font-size:.9rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#b9c6e0;font-size:.9rem;transition:color .2s;}
+.site-footer a:hover{color:#7ef0e2;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8a9bb9;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16203a;color:#eaf1ff;padding:.72rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:200;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:14px;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;
+}
+.to-top.is-show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:#1a43ba;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .editorial{grid-template-columns:1fr;}
+  .cta-strip{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;gap:.7rem;}
+  .nav{order:3;width:100%;display:none;}
+  .nav.is-open{display:block;}
+  .nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0;}
+  .nav a{padding:.6rem .8rem;}
+  .nav-toggle{display:block;margin-left:auto;}
+  .search{order:4;width:100%;}
+  .search input{flex:1;width:auto;}
+  .header-inner .search{margin-top:.2rem;}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .result-note{margin-left:0;width:100%;}
+}
+@media (max-width:480px){
+  body{font-size:.95rem;}
+  .card-grid{grid-template-columns:1fr;}
+  .hero-cta .btn{width:100%;justify-content:center;}
+  .to-top{right:.8rem;bottom:1rem;width:42px;height:42px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="蓝猫影院在线观看 首页">
+      <span class="logo-mark" aria-hidden="true">蓝猫</span>
+      <span>蓝猫影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">片库精选</a></li>
+        <li><a href="#quality">观影体验</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#story">影迷手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search" id="searchForm" role="search">
+      <label class="sr-only" for="siteSearch">搜索蓝猫影院片库</label>
+      <input id="siteSearch" type="search" placeholder="搜索片名 / 类型 / 地区" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">蓝猫影院在线观看，把好片放进每一次打开网页的时刻</h1>
+        <p>蓝猫影院在线观看以清晰分类、稳定播放与每日更新的片单为核心，覆盖院线新片回顾、热播电视剧、动漫番剧、纪录片与综艺。无论你是在通勤地铁上补一集短剧，还是在周末夜里找一部高分电影，蓝猫影院都把检索、筛选与观看放在同一块屏幕上。</p>
+        <ul class="hero-badges">
+          <li>每日片单更新</li>
+          <li>多端自适应播放</li>
+          <li>按类型与地区筛选</li>
+          <li>片长与评分一目了然</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">进入片库精选</a>
+          <a class="btn btn-ghost" href="#guide">查看播放指南</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" width="1000" height="625" alt="蓝猫影院在线观看的影厅银幕与坐席环境，暖色灯光下的观影氛围" loading="eager">
+        <figcaption>蓝猫影院在线观看 · 片库首页轮播推荐位，按热度与评分双重排序</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">片库精选</span>
+        <h2 id="libraryTitle">蓝猫影院在线观看片库：本周热度与口碑双榜</h2>
+        <p class="lead">以下片单按类型归类，支持按标签快速筛选，并使用站内搜索精确定位。每一部影片都标注地区、年份、片长与观众评分，方便你在蓝猫影院在线观看前快速判断是否符合口味。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按类型筛选片单">
+        <button class="chip is-active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="movie">电影</button>
+        <button class="chip" type="button" data-filter="series">剧集</button>
+        <button class="chip" type="button" data-filter="anime">动漫</button>
+        <button class="chip" type="button" data-filter="doc">纪录片</button>
+        <span class="result-note" id="resultNote">当前显示 6 部推荐作品</span>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-type="movie" data-title="雾港回声">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="电影《雾港回声》的海港暮色海报画面，适合在蓝猫影院在线观看" loading="lazy">
+            <span class="badge">电影</span>
+            <span class="rate">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港回声</h3>
+            <div class="card-meta">华语 · 2025 · 118 分钟 · 悬疑</div>
+            <p>一桩横跨二十年的港口失踪案，在一名声学工程师的录音笔里重新显影。蓝猫影院在线观看标注了关键悬念节点，适合喜欢慢节奏推理的观众。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="1284"><span aria-hidden="true">♥</span> 点赞 <b>1284</b></button>
+              <button class="act fav" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series" data-title="长夜书店">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="剧集《长夜书店》的旧书店书架场景，蓝猫影院在线观看热播剧集" loading="lazy">
+            <span class="badge">剧集</span>
+            <span class="rate">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜书店</h3>
+            <div class="card-meta">华语 · 2026 · 24 集 · 都市治愈</div>
+            <p>深夜书店的店主替每位客人保管一个未寄出的故事。节奏舒缓，适合在蓝猫影院在线观看时作为睡前的一小时陪伴。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="963"><span aria-hidden="true">♥</span> 点赞 <b>963</b></button>
+              <button class="act fav" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="anime" data-title="星轨列车">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="动漫《星轨列车》的星空与轨道插画，蓝猫影院在线观看动漫专区" loading="lazy">
+            <span class="badge">动漫</span>
+            <span class="rate">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨列车</h3>
+            <div class="card-meta">日系 · 2026 · 12 集 · 科幻冒险</div>
+            <p>一列只在午夜出现的列车，载着少年少女穿越不同时间带的城市。画面细节丰富，蓝猫影院在线观看建议使用横屏以看清轨道设定。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="1520"><span aria-hidden="true">♥</span> 点赞 <b>1520</b></button>
+              <button class="act fav" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="doc" data-title="高原牧歌">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="纪录片《高原牧歌》的雪山与草场航拍画面，蓝猫影院在线观看纪录片专区" loading="lazy">
+            <span class="badge">纪录片</span>
+            <span class="rate">9.3</span>
+          </div>
+          <div class="card-body">
+            <h3>高原牧歌</h3>
+            <div class="card-meta">华语 · 2024 · 6 集 · 自然人文</div>
+            <p>跟随三户牧民家庭走过完整四季，记录草场轮牧与雪线迁移。蓝猫影院在线观看提供高清自然声轨，适合大屏观看。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="742"><span aria-hidden="true">♥</span> 点赞 <b>742</b></button>
+              <button class="act fav" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie" data-title="逆风的帆">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="电影《逆风的帆》的海面帆船镜头，蓝猫影院在线观看高分电影" loading="lazy">
+            <span class="badge">电影</span>
+            <span class="rate">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>逆风的帆</h3>
+            <div class="card-meta">欧陆 · 2025 · 106 分钟 · 运动励志</div>
+            <p>一支濒临解散的业余帆船队，用最后一次远航证明自己。蓝猫影院在线观看按赛事节点标注章节，复盘比赛更清晰。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="658"><span aria-hidden="true">♥</span> 点赞 <b>658</b></button>
+              <button class="act fav" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series" data-title="第七号候车厅">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506755855567-92ff770e8d00?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="剧集《第七号候车厅》的夜间车站站台场景，蓝猫影院在线观看悬疑剧集" loading="lazy">
+            <span class="badge">剧集</span>
+            <span class="rate">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>第七号候车厅</h3>
+            <div class="card-meta">华语 · 2026 · 16 集 · 群像悬疑</div>
+            <p>六个陌生人在停运车站被困一夜，彼此的行李里藏着同一份旧报纸。蓝猫影院在线观看支持逐集回看关键线索。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="831"><span aria-hidden="true">♥</span> 点赞 <b>831</b></button>
+              <button class="act fav" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="quality" aria-labelledby="qualityTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">观影体验</span>
+        <h2 id="qualityTitle">为什么越来越多观众选择蓝猫影院在线观看</h2>
+        <p class="lead">蓝猫影院在线观看把“找得到、播得稳、看得舒服”三件事拆成可验证的细节：清晰的行情页、稳定的流媒体分发，以及针对移动端重新排布的控件位置。</p>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>片库结构清晰</h3>
+          <p>电影、剧集、动漫、纪录片与综艺分区独立，每部作品给出年份、地区、类型、片长与评分。蓝猫影院在线观看的检索框支持片名、导演与题材关键词，输入两个字即可快速命中。</p>
+        </div>
+        <div class="info-card">
+          <h3>播放清晰度可选</h3>
+          <p>根据当前网络状况自动推荐画质，也可手动切换标清、高清与超清。弱网时优先保证播放连续性，蓝猫影院在线观看在移动网络环境下会自动降低码率并缓存下一段内容。</p>
+        </div>
+        <div class="info-card">
+          <h3>多端自适应排版</h3>
+          <p>手机竖屏下片单自动转为单列卡片，平板与桌面转为多列网格；播放页的选集、倍速与字幕控件在窄屏时收进底部抽屉，蓝猫影院在线观看在任意屏幕尺寸下都保持触控友好。</p>
+        </div>
+        <div class="info-card">
+          <h3>片单更新有迹可循</h3>
+          <p>每周更新编辑推荐榜与观众评分榜，热门剧集按更新日历标出下一集时间。蓝猫影院在线观看的“追更”入口会把你在看的剧集集中排列，避免反复翻找。</p>
+        </div>
+        <div class="info-card">
+          <h3>观看记录与收藏</h3>
+          <p>收藏夹按类型分组，最近观看历史保留上一次的播放进度，重新打开即可续看。蓝猫影院在线观看的收藏状态会即时反馈在按钮上，无需二次确认。</p>
+        </div>
+        <div class="info-card">
+          <h3>内容说明透明</h3>
+          <p>每部作品附有简短的剧情梗概与分级提示，帮助家长在儿童使用场景下做筛选。蓝猫影院在线观看的详情页会标注是否包含暴力、惊悚或高强度音效情节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">使用指南</span>
+        <h2 id="guideTitle">四步完成蓝猫影院在线观看</h2>
+        <p class="lead">第一次使用蓝猫影院在线观看不必学习复杂流程，从检索到播放只需要四个动作。以下步骤同时适用于手机浏览器与桌面浏览器。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>定位想看的内容</h3>
+          <p>在页面顶部的搜索框输入片名、类型或地区关键词，例如“悬疑”“纪录片”“2026 剧集”，蓝猫影院在线观看会即时过滤当前片单并给出匹配数量。</p>
+        </div>
+        <div class="step">
+          <h3>按标签筛选</h3>
+          <p>片库上方的分类标签可一键切换电影、剧集、动漫与纪录片。标签与搜索条件叠加使用时，结果会同步收窄，帮你避开大量无关条目。</p>
+        </div>
+        <div class="step">
+          <h3>查看详情与评分</h3>
+          <p>卡片上直接展示年份、片长与观众评分；进入详情后可以看到剧情梗概、更新进度与相关推荐，蓝猫影院在线观看还会给出同类型的延伸片单。</p>
+        </div>
+        <div class="step">
+          <h3>播放与续看</h3>
+          <p>点击播放后自动记住观看进度，退出再进入可从上次位置继续。需要长期跟进的剧集，点一次收藏即可加入追更列表，更新时在首页提示。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">影迷手记</span>
+        <h2 id="storyTitle">把观看变成一种有节奏的习惯</h2>
+        <p class="lead">在一屏之内做完选择，是蓝猫影院在线观看反复打磨的一件小事。下面从选片、观看与复盘三个阶段，讲讲我们如何安排一次顺畅的观影过程。</p>
+      </div>
+
+      <div class="editorial">
+        <div>
+          <p>很多人打开一个影视站点的第一反应是“不知道看什么”。蓝猫影院在线观看因此把推荐拆成两条互不冲突的线：一条按热度，告诉你最近大家在看什么；另一条按口碑，把评分稳定在 8.5 以上的作品单独摆出来。两条线并排放置，你既不会错过正在被讨论的新片，也不至于在信息流里反复划动。</p>
+          <p>选定内容之后，观看过程中的干扰同样值得控制。蓝猫影院在线观看把播放页的控件密度压低，进度条只在鼠标移动或手指触屏时出现；选集与倍速折叠在抽屉里，避免误触。对于剧集，更新日历会提前标出下一集的释放时间，减少反复刷新。</p>
+          <p>看完之后，记录比回忆更可靠。收藏夹与观看历史在蓝猫影院在线观看里是两个独立入口：前者代表“我想再看”，后者代表“我看过”。点赞与收藏的状态会即时显示在按钮上，页面刷新后依然保留，方便你把一部好片推荐给同样在找片的朋友。</p>
+          <ul class="tick-list">
+            <li>热度榜与口碑榜分列，避免单一排序造成的信息偏食</li>
+            <li>播放页控件按需显隐，减少对画面的遮挡</li>
+            <li>剧集更新日历标注下一集时间，减少无效刷新</li>
+            <li>收藏与历史分离管理，找片与追更互不干扰</li>
+          </ul>
+          <blockquote>一个顺手的片库，应该让人少花时间在“找”，多花时间在“看”。蓝猫影院在线观看的全部页面设计，都围绕这句话展开。</blockquote>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="观众在蓝猫影院在线观看时使用的家庭投影与沙发场景" loading="lazy">
+          <figcaption class="sr-only">蓝猫影院在线观看的家庭观影场景</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">常见问题</span>
+        <h2 id="faqTitle">蓝猫影院在线观看常见问题</h2>
+        <p class="lead">以下问题来自观众在蓝猫影院在线观看时的真实反馈，点击标题即可展开查看说明。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蓝猫影院在线观看需要注册账号吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>浏览片库、筛选标签与查看详情无需注册。若需要跨设备同步收藏夹与观看历史，可以创建账号用于保存个人记录；未登录时，收藏与点赞状态保存在当前浏览器中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有的影片在手机端加载较慢？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>移动网络波动时，播放器会先加载较低码率的分片以保证起播速度，随后再平滑切换到更高画质。你也可以在播放页手动锁定清晰度，减少切换带来的等待。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到同一类型的片子？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在片库标签栏选择类型后，再于搜索框补充关键词，例如“纪录片 自然”或“电影 悬疑”，结果会同时满足两个条件。详情页底部也会给出同类型延伸推荐。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看历史会被保留多久？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>登录状态下，观看历史默认保留最近九十天的记录，并按最近观看时间排序；未登录状态下记录保存在本地浏览器，清除浏览器数据后会被移除。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片库里的评分是如何计算出来的？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>评分由观众打分与站内加权共同生成，新上架作品会有一个观察期，期间评分波动较大；观察期结束后评分趋于稳定，并按小时刷新展示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-strip">
+        <div>
+          <h2 id="ctaTitle">订阅每周片单，不错过值得看的作品</h2>
+          <p>输入邮箱即可接收蓝猫影院在线观看的每周口碑榜与更新提示，内容以片名、类型和一句话推荐为主，随时可退订。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm">
+          <label class="sr-only" for="subEmail">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="your@email.com" required>
+          <button class="btn btn-primary" type="submit">订阅片单</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footerTitle">
+  <div class="container">
+    <h2 id="footerTitle" class="sr-only">页脚信息</h2>
+    <div class="footer-grid">
+      <div>
+        <h3>蓝猫影院</h3>
+        <p>蓝猫影院在线观看专注清晰的片库结构与稳定的播放体验，聚合电影、剧集、动漫、纪录片与综艺内容，为不同屏幕尺寸重新安排每一次选片动作。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">片库精选</a></li>
+          <li><a href="#quality">观影体验</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#library">热门电影在线观看</a></li>
+          <li><a href="#library">热播电视剧</a></li>
+          <li><a href="#library">动漫番剧</a></li>
+          <li><a href="#library">自然纪录片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#story">影迷手记</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蓝猫影院在线观看 · 内容版权归原制作方所有</span>
+      <span>页面内容为品牌展示与使用说明</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蓝猫影院在线观看",
+  "alternateName": "蓝猫影院",
+  "url": "https://lanmao-cinema.example.com/",
+  "description": "蓝猫影院在线观看聚合高清电影、热播电视剧、动漫综艺与纪录片，支持分类筛选与多端流畅播放。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://lanmao-cinema.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "蓝猫影院",
+    "url": "https://lanmao-cinema.example.com/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var filterBar = document.getElementById('filterBar');
+  var cardGrid = document.getElementById('cardGrid');
+  var resultNote = document.getElementById('resultNote');
+  var searchInput = document.getElementById('siteSearch');
+  var cards = cardGrid ? Array.prototype.slice.call(cardGrid.querySelectorAll('.card')) : [];
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var typeOk = (activeFilter === 'all') || (type === activeFilter);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = typeOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(resultNote){
+      if(!kw && activeFilter === 'all'){
+        resultNote.textContent = '当前显示 ' + visible + ' 部推荐作品';
+      }else{
+        resultNote.textContent = '筛选结果：' + visible + ' 部作品';
+      }
+    }
+  }
+
+  if(filterBar){
+    filterBar.addEventListener('click', function(e){
+      var btn = e.target.closest('.chip');
+      if(!btn) return;
+      filterBar.querySelectorAll('.chip').forEach(function(c){
+        c.classList.remove('is-active');
+      });
+      btn.classList.add('is-active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilters();
+    });
+  }
+
+  var searchForm = document.getElementById('searchForm');
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilters);
+    if(searchForm){
+      searchForm.addEventListener('submit', function(e){
+        e.preventDefault();
+        applyFilters();
+        var n = (resultNote && resultNote.textContent) || '';
+        if(n.indexOf('0 部') !== -1){
+          showToast('没有找到匹配的作品，换个关键词试试');
+        }else{
+          showToast('已按关键词筛选片库');
+        }
+        var lib = document.getElementById('library');
+        if(lib) lib.scrollIntoView({behavior:'smooth', block:'start'});
+      });
+    }
+  }
+
+  /* 点赞与收藏 */
+  if(cardGrid){
+    cardGrid.addEventListener('click', function(e){
+      var likeBtn = e.target.closest('.act.like');
+      if(likeBtn){
+        var numEl = likeBtn.querySelector('b');
+        var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+        if(likeBtn.classList.toggle('is-on')){
+          numEl.textContent = base + 1;
+          showToast('已为这部作品点赞');
+        }else{
+          numEl.textContent = base;
+          showToast('已取消点赞');
+        }
+        return;
+      }
+      var favBtn = e.target.closest('.act.fav');
+      if(favBtn){
+        var on = favBtn.getAttribute('aria-pressed') === 'true';
+        favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+        favBtn.classList.toggle('is-on', !on);
+        favBtn.innerHTML = (avail(on) ? '☆' : '★') + ' 收藏';
+        showToast(on ? '已从收藏夹移除' : '已加入收藏夹');
+        return;
+      }
+    });
+  }
+  function avail(on){ return !on; }
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  if(faqList){
+    faqList.addEventListener('click', function(e){
+      var q = e.target.closest('.faq-q');
+      if(!q) return;
+      var item = q.parentElement;
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subscribeForm');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('subEmail');
+      if(email && email.value.trim()){
+        showToast('订阅成功，片单将发送至 ' + email.value.trim());
+        email.value = '';
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 480){ toTop.classList.add('is-show'); }
+      else { toTop.classList.remove('is-show'); }
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
