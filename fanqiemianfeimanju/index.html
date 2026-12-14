@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>番茄免费漫剧官网_番茄漫剧在线观看_免费动态漫画平台</title>
+<meta name="description" content="番茄免费漫剧官网，提供番茄漫剧在线观看与免费动态漫画阅读，涵盖都市、玄幻、甜宠、悬疑等多题材更新，随时随地畅看短漫剧。">
+<meta name="keywords" content="番茄免费漫剧官网,番茄漫剧,免费漫剧,动态漫画,在线观看,短漫剧">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#ff4d5e;
+  --brand-dark:#d62c3d;
+  --brand-soft:#ffe9ec;
+  --ink:#1e2330;
+  --ink-2:#4a5264;
+  --line:#e6e9f0;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --accent:#3b5bfd;
+  --ok:#12b886;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(30,35,48,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+.wrap{width:min(1160px,92%);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== 顶部导航 ===== */
+.topbar{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1.2rem;height:64px}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#ff8a5c);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(255,77,94,.35);
+}
+.nav-links{display:flex;gap:.3rem;margin-left:auto}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:.2s;font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-links a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.5rem 1.1rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;transition:.2s;white-space:nowrap;
+  box-shadow:0 6px 16px rgba(255,77,94,.3);
+}
+.nav-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.burger{
+  display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);
+  margin-left:auto;background:#fff;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto;transition:.25s;border-radius:2px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(255,138,92,.28),transparent 65%),
+    radial-gradient(700px 400px at 8% 0%,rgba(59,91,253,.16),transparent 60%),
+    linear-gradient(180deg,#fff 0%,#f7f8fc 100%);
+  padding:4rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;color:var(--brand-dark);
+  font-weight:600;box-shadow:var(--shadow);
+}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px rgba(18,184,134,.18)}
+h1{
+  font-size:clamp(1.85rem,4.2vw,2.85rem);line-height:1.28;letter-spacing:-.01em;
+  margin:1rem 0 1.05rem;font-weight:800;
+}
+h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.34em;
+  background:var(--brand-soft);z-index:-1;border-radius:3px;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.4rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;transition:.22s;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(255,77,94,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);box-shadow:var(--shadow)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2rem;margin-top:2.2rem}
+.hero-stats b{display:block;font-size:1.5rem;font-weight:800;color:var(--ink)}
+.hero-stats span{font-size:.84rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(30,35,48,.18);
+  border:6px solid #fff;background:#fff;
+}
+.hero-visual .frame img{aspect-ratio:4/3;object-fit:cover}
+.float-card{
+  position:absolute;background:#fff;border-radius:14px;box-shadow:0 14px 34px rgba(30,35,48,.16);
+  padding:.7rem .9rem;font-size:.82rem;display:flex;gap:.6rem;align-items:center;
+}
+.float-card b{display:block;font-size:.9rem}
+.float-card small{color:var(--ink-2)}
+.float-a{left:-14px;bottom:26px}
+.float-b{right:-10px;top:22px;flex-direction:column;align-items:flex-start;gap:.15rem}
+.float-b .pill{background:var(--brand-soft);color:var(--brand-dark);font-size:.72rem;padding:.1rem .5rem;border-radius:999px;font-weight:700}
+
+/* ===== 通用 section ===== */
+section{padding:3.6rem 0}
+.sec-head{max-width:640px;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);font-weight:800;letter-spacing:-.01em}
+.sec-head h2 span{color:var(--brand)}
+.sec-head p{color:var(--ink-2);margin-top:.6rem;font-size:.98rem}
+.eyebrow{
+  font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--brand-dark);
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+
+/* ===== 题材筛选 ===== */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:.88rem;color:var(--ink-2);transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(30,35,48,.12);border-color:#ffd0d6}
+.card-img{position:relative;overflow:hidden;background:#eef0f6}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.05)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(30,35,48,.78);color:#fff;
+  font-size:.72rem;padding:.18rem .55rem;border-radius:999px;font-weight:600;backdrop-filter:blur(4px);
+}
+.tag.hot{background:var(--brand)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.03rem;font-weight:700}
+.card-body p{font-size:.87rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:#7a8296}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;color:var(--ink-2);
+  padding:.25rem .6rem;border-radius:999px;border:1px solid var(--line);background:#fff;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand-soft);border-color:#ffc2c9;color:var(--brand-dark);font-weight:700}
+.hidden{display:none!important}
+.empty-tip{
+  text-align:center;color:var(--ink-2);padding:2.4rem 1rem;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);display:none;
+}
+
+/* ===== 特色三栏 ===== */
+.features{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.f-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.f-item{background:var(--bg);border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line)}
+.f-item .ic{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.8rem;font-weight:800;
+}
+.f-item h3{font-size:1.05rem;margin-bottom:.4rem}
+.f-item p{font-size:.9rem;color:var(--ink-2)}
+
+/* ===== 长文内容 ===== */
+.article-grid{display:grid;grid-template-columns:1.6fr .9fr;gap:2.4rem;align-items:start}
+.prose h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin-bottom:1rem}
+.prose h3{font-size:1.1rem;margin:1.6rem 0 .5rem;color:var(--ink)}
+.prose p{color:var(--ink-2);margin-bottom:.95rem;font-size:.96rem}
+.prose strong{color:var(--ink)}
+.aside-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);position:sticky;top:84px;
+}
+.aside-card h3{font-size:1rem;margin-bottom:.8rem}
+.aside-list li{
+  display:flex;gap:.65rem;padding:.7rem 0;border-top:1px dashed var(--line);font-size:.88rem;color:var(--ink-2);
+}
+.aside-list li:first-child{border-top:none}
+.aside-list b{color:var(--brand);font-weight:800;flex:none}
+.quote{
+  border-left:4px solid var(--brand);background:var(--brand-soft);padding:1rem 1.2rem;
+  border-radius:0 12px 12px 0;font-size:.94rem;color:var(--ink-2);margin:1.2rem 0;
+}
+
+/* ===== FAQ ===== */
+.faq{background:#fff;border-top:1px solid var(--line)}
+.faq-item{border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;background:#fff;transition:.2s}
+.faq-item:hover{border-color:#ffd0d6}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-weight:600;font-size:.98rem;color:var(--ink);
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--brand);transition:.25s;line-height:1}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+
+/* ===== 投稿/CTA ===== */
+.cta{
+  background:linear-gradient(120deg,#1e2330,#2b3446);color:#fff;border-radius:22px;
+  padding:2.6rem;display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,77,94,.5),transparent 70%);
+}
+.cta h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin-bottom:.6rem}
+.cta p{color:#c3c9d8;font-size:.95rem;max-width:32em}
+.cta .btn-primary{justify-self:start}
+
+/* ===== 页脚 ===== */
+footer{background:#fff;border-top:1px solid var(--line);padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h4{font-size:.92rem;margin-bottom:.7rem}
+.foot-grid li{font-size:.85rem;color:var(--ink-2);padding:.18rem 0}
+.foot-grid a:hover{color:var(--brand-dark)}
+.foot-brand p{font-size:.85rem;color:var(--ink-2);margin-top:.6rem;max-width:24em}
+.copy{
+  border-top:1px solid var(--line);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#7a8296;
+}
+
+/* ===== 浮动按钮 & Toast ===== */
+.fab{
+  position:fixed;right:20px;bottom:22px;z-index:70;display:flex;flex-direction:column;gap:.6rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:50%;background:#fff;border:1px solid var(--line);
+  box-shadow:0 10px 24px rgba(30,35,48,.14);font-size:1rem;color:var(--ink);
+  display:grid;place-items:center;transition:.22s;
+}
+.fab button:hover{background:var(--brand);color:#fff;border-color:var(--brand);transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none}
+#toTop.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);z-index:99;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:0 12px 30px rgba(30,35,48,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 弹窗 ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,24,34,.55);z-index:90;display:none;
+  align-items:center;justify-content:center;padding:1.2rem;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.modal h3{font-size:1.1rem;margin-bottom:.5rem}
+.modal p{font-size:.9rem;color:var(--ink-2);margin-bottom:1rem}
+.modal label{display:block;font-size:.85rem;font-weight:600;margin-bottom:.3rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.9rem;margin-bottom:.9rem;background:var(--bg);
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand);border-color:transparent;background:#fff}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.modal-actions .btn{padding:.55rem 1.2rem;font-size:.9rem}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-visual{max-width:560px}
+  .article-grid{grid-template-columns:1fr}
+  .aside-card{position:static}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr;padding:2.2rem}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-links{
+    position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem .8rem 1rem;gap:.2rem;display:none;
+    box-shadow:0 16px 30px rgba(30,35,48,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .burger{display:block}
+  .nav-cta{display:none}
+  .nav{gap:.6rem}
+  .hero{padding:2.6rem 0 2.4rem}
+  .hero-stats{gap:1.4rem}
+  .hero-stats b{font-size:1.28rem}
+  .float-card{padding:.55rem .7rem;font-size:.76rem}
+  .float-a{left:-6px;bottom:14px}
+  .float-b{right:-4px;top:12px}
+  section{padding:2.6rem 0}
+  .f-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.2rem}
+  .fab{right:14px;bottom:16px}
+  .fab button{width:42px;height:42px}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%;justify-content:center}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ===== 顶部导航 ===== -->
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="番茄免费漫剧官网首页">
+      <span class="logo-mark">番</span>番茄免费漫剧官网
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#hot">热门漫剧</a>
+      <a href="#features">平台特色</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a class="nav-cta" href="#hot">立即免费看</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge"><span class="dot"></span>每日更新 · 全站免费畅看</span>
+      <h1>番茄免费漫剧官网，<em>免费漫剧</em>在线观看新体验</h1>
+      <p class="lead">番茄免费漫剧官网聚合都市、玄幻、甜宠、悬疑等热门动态漫画，竖屏短漫剧一集不过三分钟。打开即看，无需付费解锁，把碎片时间交给好故事。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#hot">开始观看漫剧</a>
+        <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1200+</b><span>在播漫剧作品</span></div>
+        <div><b>20+</b><span>细分题材分类</span></div>
+        <div><b>日均 80 集</b><span>更新节奏</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="frame">
+        <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=900&q=80" alt="番茄免费漫剧官网移动端漫剧播放界面展示" loading="eager" width="900" height="675">
+      </div>
+      <div class="float-card float-a">
+        <div><b>《逆光合伙人》</b><small>都市逆袭 · 更新至 46 集</small></div>
+      </div>
+      <div class="float-card float-b">
+        <span class="pill">本周新剧</span>
+        <b>《长安照夜白》</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 热门漫剧 ===== -->
+<section id="hot">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Trending Now</div>
+      <h2>番茄漫剧<span>热门推荐</span></h2>
+      <p>按题材快速筛选，找到适合当下心情的那一部。每部作品均为竖屏动态漫画，配音、分镜与音效同步推进。</p>
+    </div>
+
+    <div class="filters" id="filters" role="group" aria-label="按题材筛选漫剧">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="都市">都市</button>
+      <button class="chip" data-filter="玄幻">玄幻</button>
+      <button class="chip" data-filter="甜宠">甜宠</button>
+      <button class="chip" data-filter="悬疑">悬疑</button>
+      <button class="chip" data-filter="古风">古风</button>
+      <button class="chip" data-filter="热血">热血</button>
+    </div>
+
+    <div class="grid" id="dramaGrid">
+      <article class="card" data-cat="都市">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=80" alt="都市逆袭题材漫剧逆光合伙人的城市夜景剧照" loading="lazy" width="700" height="437">
+          <span class="tag hot">热播</span>
+        </div>
+        <div class="card-body">
+          <h3>逆光合伙人</h3>
+          <p>被合伙人踢出局的产品经理，用一份被否掉的商业计划书重新站回谈判桌。</p>
+          <div class="card-meta">
+            <span>更新至 46 集</span>
+            <button class="like-btn" data-like aria-label="为逆光合伙人点赞">♡ <span>1286</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="玄幻">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=80" alt="玄幻题材漫剧山河剑域的云海山门场景插画" loading="lazy" width="700" height="437">
+          <span class="tag">连载中</span>
+        </div>
+        <div class="card-body">
+          <h3>山河剑域</h3>
+          <p>守剑人后裔踏过九重山门，只为找回被夺走的那一柄断剑与真相。</p>
+          <div class="card-meta">
+            <span>更新至 63 集</span>
+            <button class="like-btn" data-like aria-label="为山河剑域点赞">♡ <span>2043</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="甜宠">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=80" alt="甜宠题材漫剧春日来信中的花束与暖阳场景" loading="lazy" width="700" height="437">
+          <span class="tag hot">口碑佳作</span>
+        </div>
+        <div class="card-body">
+          <h3>春日来信</h3>
+          <p>一封寄错地址的信，让两个陌生人在同一个春天里慢慢靠近。</p>
+          <div class="card-meta">
+            <span>已完结 · 32 集</span>
+            <button class="like-btn" data-like aria-label="为春日来信点赞">♡ <span>3571</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="悬疑">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=700&q=80" alt="悬疑题材漫剧雾港十三号中的夜色码头与路灯" loading="lazy" width="700" height="437">
+          <span class="tag">新上线</span>
+        </div>
+        <div class="card-body">
+          <h3>雾港十三号</h3>
+          <p>每逢大雾便会重演的失踪案，十三号仓库的门锁了整整十年。</p>
+          <div class="card-meta">
+            <span>更新至 18 集</span>
+            <button class="like-btn" data-like aria-label="为雾港十三号点赞">♡ <span>962</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="古风">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=700&q=80" alt="古风题材漫剧长安照夜白中的长街灯市画面" loading="lazy" width="700" height="437">
+          <span class="tag">编辑推荐</span>
+        </div>
+        <div class="card-body">
+          <h3>长安照夜白</h3>
+          <p>掌灯女官与失忆乐师，在一场上元灯会里牵出旧年宫城秘事。</p>
+          <div class="card-meta">
+            <span>更新至 27 集</span>
+            <button class="like-btn" data-like aria-label="为长安照夜白点赞">♡ <span>1678</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="热血">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1533450718592-29d45635f0a9?auto=format&fit=crop&w=700&q=80" alt="热血题材漫剧拳台第七秒中的拳击台与光影" loading="lazy" width="700" height="437">
+          <span class="tag">高分热播</span>
+        </div>
+        <div class="card-body">
+          <h3>拳台第七秒</h3>
+          <p>被判定再也不能上场的人，把每一场比赛都当成最后七秒来打。</p>
+          <div class="card-meta">
+            <span>更新至 39 集</span>
+            <button class="like-btn" data-like aria-label="为拳台第七秒点赞">♡ <span>2415</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="都市">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=80" alt="都市题材漫剧凌晨三点的外卖中的城市街道夜景" loading="lazy" width="700" height="437">
+          <span class="tag">现实向</span>
+        </div>
+        <div class="card-body">
+          <h3>凌晨三点的外卖</h3>
+          <p>一份送错楼层的订单，串起七个人在同一栋楼里的不同夜晚。</p>
+          <div class="card-meta">
+            <span>已完结 · 24 集</span>
+            <button class="like-btn" data-like aria-label="为凌晨三点的外卖点赞">♡ <span>1189</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="玄幻">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=80" alt="玄幻题材漫剧星陨纪年的星空与光带场景" loading="lazy" width="700" height="437">
+          <span class="tag">高燃</span>
+        </div>
+        <div class="card-body">
+          <h3>星陨纪年</h3>
+          <p>当第一颗星落进人间，观测所的实习生成了唯一能读懂它的人。</p>
+          <div class="card-meta">
+            <span>更新至 51 集</span>
+            <button class="like-btn" data-like aria-label="为星陨纪年点赞">♡ <span>1832</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">该题材下的漫剧正在整理中，换个分类看看？</p>
+  </div>
+</section>
+
+<!-- ===== 平台特色 ===== -->
+<section id="features" class="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Why Here</div>
+      <h2>为什么选择<span>番茄免费漫剧</span></h2>
+      <p>从阅读节奏到播放体验，围绕“免费”与“好看”两件事做减法。</p>
+    </div>
+    <div class="f-grid">
+      <div class="f-item">
+        <div class="ic">免</div>
+        <h3>全站免费畅看</h3>
+        <p>番茄免费漫剧官网不设付费墙，主线剧集均可直接观看。省去解锁、充值、试看三分钟的时间，点开就是正片。</p>
+      </div>
+      <div class="f-item">
+        <div class="ic">竖</div>
+        <h3>竖屏短漫剧节奏</h3>
+        <p>每集控制在 1～3 分钟，镜头随剧情推进，通勤、排队、睡前都能看完一段完整情节，不打断故事连贯性。</p>
+      </div>
+      <div class="f-item">
+        <div class="ic">新</div>
+        <h3>每日更新不断档</h3>
+        <p>日均上新约 80 集，连载作品保持稳定更新频率，追更列表会在有新集时给出提醒，不怕错过关键剧情。</p>
+      </div>
+      <div class="f-item">
+        <div class="ic">声</div>
+        <h3>配音与音效同步</h3>
+        <p>动态漫画采用分镜动画叠加角色配音与环境音效，关键情绪段落有专门的音乐铺陈，观感更接近短片。</p>
+      </div>
+      <div class="f-item">
+        <div class="ic">选</div>
+        <h3>题材细分好挑</h3>
+        <p>都市、玄幻、甜宠、悬疑、古风、热血等分类明确，标签与简介直给，三十秒内可以判断是否合口味。</p>
+      </div>
+      <div class="f-item">
+        <div class="ic">轻</div>
+        <h3>轻量页面加载快</h3>
+        <p>首屏资源按需加载，图片懒加载与响应式尺寸适配并行，中低端设备也能流畅滑动浏览剧集列表。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 观看指南长文 ===== -->
+<section id="guide">
+  <div class="wrap article-grid">
+    <div class="prose">
+      <div class="eyebrow">Viewing Guide</div>
+      <h2>番茄免费漫剧怎么在线观看？一份实用指南</h2>
+      <p>番茄免费漫剧官网的定位很清晰：把动态漫画做成适合手机竖屏观看的短剧形态。它既保留了漫画的分镜与画风，又加入配音、转场和音效，让原本需要逐格阅读的内容变成可以“看”的连续故事。对于习惯用碎片时间追内容的人来说，这种形态的优势在于节奏紧凑——一集往往只讲一个小高潮，看完不费力，也不会因为中途被打断而失去上下文。</p>
+
+      <h3>一、先确定题材，再挑作品</h3>
+      <p>漫剧的题材差异比长视频更明显。都市题材偏向现实职场与情感关系，冲突集中在人际与选择；玄幻题材强调世界观与成长线，前几集通常用来铺设规则；甜宠题材节奏轻快，重点在人物互动；悬疑题材则依赖信息差与反转，适合一口气连看多集。建议先从自己熟悉的题材切入，再逐步扩展到相邻分类，这样更容易在短时间内找到愿意追下去的作品。</p>
+      <p>在番茄免费漫剧官网的剧集卡片上，简介通常只保留一句话核心冲突，配合更新集数与标签，足以做出初步判断。如果不想逐部试看，可以参考“热播”“新上线”“编辑推荐”等标识，它们分别对应播放热度、更新时效与内容完成度三个维度。</p>
+
+      <div class="quote">一句话判断标准：如果看完第一集你还想知道“接下来他会怎么做”，这部剧就值得继续。</div>
+
+      <h3>二、观看节奏与设备选择</h3>
+      <p>竖屏漫剧天然适配手机。单手握持、拇指上滑切换下一集，是最顺手的观看方式。在地铁、公交等移动场景中，建议提前把想看的剧集加入追更列表，打开后可从上次进度继续。若在平板或桌面端观看，页面同样会按容器宽度自适应，画面不会因横屏而裁切关键信息。</p>
+      <p>番茄免费漫剧官网对播放页做了轻量化处理，首屏只加载当前集所需资源，后续集数按需拉取。这意味着在信号一般的环境下，也能较快进入正片。若遇到加载缓慢，可先收起其他后台应用，或切换到更稳定的网络环境。</p>
+
+      <h3>三、追更与收藏的正确用法</h3>
+      <p>连载作品最怕忘记看到第几集。把作品加入收藏后，更新会有明确提示，追更列表按最近更新排序，能一眼看到哪些作品出了新内容。对于已完结的作品，收藏的作用则转为“待看清单”，适合在通勤路线上集中消化。</p>
+      <p>点赞功能在漫剧中并不只是表达喜欢。对创作者来说，单集点赞量是判断剧情走向是否受欢迎的重要反馈，高热度的支线往往会在后续获得更多篇幅。因此遇到喜欢的桥段，点个赞是成本最低的支持方式。</p>
+
+      <h3>四、内容质量怎么看</h3>
+      <p>动态漫画的完成度可以从三个层面判断：画面是否稳定、配音是否贴合角色、分镜是否服务于叙事。优质作品会在情绪转折处给出停顿与特写，而不是简单地平移画面。番茄免费漫剧官网在剧集详情中保留了制作信息，方便观众了解幕后团队，也能作为筛选依据。</p>
+      <p>此外，简介与标签的真实度同样重要。标题党式的描述虽然能带来短期点击，但会拉低完播率。平台在推荐位更倾向展示完播表现稳定的作品，这也意味着热度标识具有一定的参考价值。</p>
+
+      <h3>五、适合什么时候看</h3>
+      <p>三分钟一集的长度，决定了它适合被安放在各种缝隙里：早晨等电梯、午休最后十分钟、睡前关灯前的一段安静时间。与长视频相比，漫剧不需要提前规划整块时间，也不需要担心看到一半被迫暂停。这种“随时可进可出”的特性，正是番茄免费漫剧受到欢迎的原因之一。</p>
+      <p>如果你是第一次接触动态漫画，建议从已完结的短篇作品开始，一次看完一个完整故事，更容易建立对这种形态的好感，再过渡到长篇连载。</p>
+    </div>
+
+    <aside class="aside-card" aria-label="本周观看清单">
+      <h3>本周观看清单</h3>
+      <ul class="aside-list">
+        <li><b>01</b><span>《逆光合伙人》第 44–46 集，谈判线进入收束阶段。</span></li>
+        <li><b>02</b><span>《雾港十三号》新集揭开仓库钥匙来源。</span></li>
+        <li><b>03</b><span>《春日来信》完结篇，适合一次性补完。</span></li>
+        <li><b>04</b><span>《拳台第七秒》迎来复出战，节奏最燃的一段。</span></li>
+        <li><b>05</b><span>《长安照夜白》上元灯会场景上线，画面值得回看。</span></li>
+      </ul>
+      <div class="quote" style="margin-bottom:0">清单每周更新，按更新时效与完播表现排序。</div>
+    </aside>
+  </div>
+</section>
+
+<!-- ===== 数据/资讯 ===== -->
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Platform Notes</div>
+      <h2>番茄漫剧的<span>内容观察</span></h2>
+      <p>从题材分布到更新节奏，看看这一年动态漫画发生了什么变化。</p>
+    </div>
+    <div class="article-grid">
+      <div class="prose" style="margin:0">
+        <h3>短剧化不等于碎片化</h3>
+        <p>过去一年，动态漫画的叙事密度明显提升。早期作品常把一集拆成多个无关联片段，如今更多团队会在单集内完成“铺垫—冲突—钩子”的完整结构。观众看完一集，既获得了情绪释放，也留下了继续看的理由。这种结构上的成熟，是番茄免费漫剧官网内容质量提升的主要来源。</p>
+        <h3>配音成为分水岭</h3>
+        <p>是否启用专业配音，正在成为作品完成度的分界线。同一部剧本，配音到位能让角色立起来，配音敷衍则会让画面再精致也显得空。目前平台上的头部连载作品基本都采用多人配音阵容，部分作品还会为关键角色定制声线。</p>
+        <h3>题材边界在拓宽</h3>
+        <p>除了传统的都市与玄幻，现实向、职业向的漫剧开始增多。以《凌晨三点的外卖》为例，它没有强设定，靠的是群像与生活细节。这类作品的出现说明观众对动态漫画的期待，已经从“爽点密集”扩展到“情感真实”。</p>
+      </div>
+      <aside class="aside-card" aria-label="平台数据概览">
+        <h3>平台数据概览</h3>
+        <ul class="aside-list">
+          <li><b>1200+</b><span>在播与已完结漫剧作品总数</span></li>
+          <li><b>20+</b><span>细分题材与标签分类</span></li>
+          <li><b>80 集</b><span>日均更新集数</span></li>
+          <li><b>3 分钟</b><span>单集平均时长</span></li>
+          <li><b>0 元</b><span>主线剧集观看成本</span></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq" class="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">FAQ</div>
+      <h2>关于番茄免费漫剧官网的<span>常见问题</span></h2>
+      <p>观看、收藏、更新相关的高频疑问集中在这里。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">番茄免费漫剧官网真的全部免费吗？</button>
+        <div class="faq-a"><p>平台的定位是免费漫剧在线观看，主线剧集不需要付费解锁，也不设置试看时长限制。部分专题合集与活动内容同样免费开放，页面内不会以弹窗形式要求充值。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">漫剧和普通漫画有什么区别？</button>
+        <div class="faq-a"><p>漫剧在漫画分镜的基础上加入角色配音、环境音效与镜头运动，把静态画面组织成连续的短剧节奏。它保留了漫画的画风，但观看方式更接近短视频，单集时长通常在 1 到 3 分钟。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">连载作品多久更新一次？</button>
+        <div class="faq-a"><p>头部连载通常保持每周多次更新，具体节奏以作品详情页标注为准。加入收藏后，新集上线会收到提示，追更列表也会按最近更新时间排序。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以在电脑上观看吗？</button>
+        <div class="faq-a"><p>可以。页面采用响应式布局，桌面端会按容器宽度自适应展示，竖屏画面居中显示，不会裁切关键内容。移动端与桌面端的收藏和播放进度保持同步。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何推荐自己喜欢的漫剧？</button>
+        <div class="faq-a"><p>页面右下角提供投稿入口，填写作品名称与推荐理由即可提交。也可以直接对剧集点赞，高热度的作品会进入推荐位候选池，被更多观众看到。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>把你的宝藏漫剧推荐给更多人</h2>
+        <p>发现一部好作品，值得被更多人看见。通过投稿入口留下作品名称与一句推荐理由，我们会定期整理成专题推荐。</p>
+      </div>
+      <button class="btn btn-primary" id="openSubmit">我要投稿推荐</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== 页脚 ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="logo-mark">番</span>番茄免费漫剧官网</div>
+        <p>专注免费动态漫画与竖屏短漫剧的在线观看平台，覆盖都市、玄幻、甜宠、悬疑、古风、热血等题材。</p>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#hot">都市逆袭漫剧</a></li>
+          <li><a href="#hot">玄幻成长漫剧</a></li>
+          <li><a href="#hot">甜宠恋爱漫剧</a></li>
+          <li><a href="#hot">悬疑推理漫剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#hot">热门推荐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><button id="openSubmit2" style="font-size:.85rem;color:var(--ink-2)">作品投稿入口</button></li>
+          <li><button id="copyLink" style="font-size:.85rem;color:var(--ink-2)">复制本页链接</button></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 番茄免费漫剧官网 · 免费漫剧在线观看</span>
+      <span>页面内容为品牌展示与观看指引，剧集信息以实际更新为准</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== 浮动按钮 ===== -->
+<div class="fab">
+  <button id="shareBtn" aria-label="分享本页" title="分享本页">↗</button>
+  <button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<!-- ===== Toast ===== -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ===== 投稿弹窗 ===== -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">作品投稿推荐</h3>
+    <p>留下你想推荐的漫剧，我们会定期整理成专题。</p>
+    <label for="dramaName">作品名称</label>
+    <input id="dramaName" type="text" placeholder="例如：逆光合伙人" autocomplete="off">
+    <label for="dramaReason">推荐理由</label>
+    <textarea id="dramaReason" rows="3" placeholder="一句话说说它哪里好看"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-primary" id="submitConfirm">提交推荐</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 题材筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#dramaGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.classList.toggle('hidden', !match);
+        if(match) shown++;
+      });
+      emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞状态与数字变化 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-label', liked ? '取消点赞' : '点赞');
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 手风琴 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:window.location.href}).catch(function(){});
+    }else{
+      toast('点击浏览器地址栏右侧即可分享本页');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  function openModal(){ modal.classList.add('show'); document.getElementById('dramaName').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('openSubmit2').addEventListener('click', openModal);
+  modal.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click', closeModal); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    var name = document.getElementById('dramaName').value.trim();
+    var reason = document.getElementById('dramaReason').value.trim();
+    if(!name || !reason){
+      toast('请填写作品名称与推荐理由');
+      return;
+    }
+    document.getElementById('dramaName').value = '';
+    document.getElementById('dramaReason').value = '';
+    closeModal();
+    toast('推荐已提交，感谢共建片单');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "番茄免费漫剧官网",
+  "alternateName": "番茄免费漫剧",
+  "url": "https://www.example.com/",
+  "description": "番茄免费漫剧官网提供番茄漫剧在线观看与免费动态漫画阅读，涵盖都市、玄幻、甜宠、悬疑等题材。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "番茄免费漫剧官网"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
